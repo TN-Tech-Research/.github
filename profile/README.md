@@ -5,9 +5,9 @@
 
 | Area | Contact |
 |---|---|
-| Office of Research / Sponsored Programs | [research@tntech.edu](mailto:research@tntech.edu) |
-| Research compliance, CITI, export controls, research security, COI | [ResearchCompliance@tntech.edu](mailto:ResearchCompliance@tntech.edu) |
-| IRB | [IRB@tntech.edu](mailto:IRB@tntech.edu) |
+| Office of Sponsored Programs | [research@tntech.edu](mailto:research@tntech.edu) |
+| Research compliance, security, and Training | [ResearchCompliance@tntech.edu](mailto:ResearchCompliance@tntech.edu) |
+| Institutional Review Board | [IRB@tntech.edu](mailto:IRB@tntech.edu) |
 | IACUC | [IACUC@tntech.edu](mailto:IACUC@tntech.edu) |
 
 ---
@@ -16,7 +16,7 @@
 
 - [Institutional Information](#institutional-information)
   - [Legal name, address, and organization type](#legal-name-address-and-organization-type)
-  - [Common proposal identifiers](#common-proposal-identifiers)
+  - [Common Institutional identifiers](#common-proposal-identifiers)
   - [Authorized officials and business contacts](#authorized-officials-and-business-contacts)
   - [Congressional and location information](#congressional-and-location-information)
   - [Rates: F&A, fringe, state, institutional agreements, and business/industry](#rates-fa-fringe-state-institutional-agreements-and-businessindustry)
@@ -64,7 +64,7 @@
 | Charter | Tennessee General Assembly, 1915 |
 | Board | [Tennessee Tech Board of Trustees](https://www.tntech.edu/about/board/) |
 
-### Common proposal identifiers
+### Common Institutional identifiers
 
 | Identifier | Value / note |
 |---|---|
@@ -567,51 +567,9 @@ Key links:
 - [Centers and Facilities](https://www.tntech.edu/research/centers-facilities.php)
 - [Centers and Institutes](https://www.tntech.edu/research/centers-institutes.php)
 
-Selected facilities/resources mentioned on the Research site include:
-
-| Area | Resource | Notes |
-|---|---|---|
-| RF / wireless systems | RF Anechoic Chamber | 18' x 18' x 10' covered RF anechoic chamber with turntable and walkway absorbers. |
-| RF / wireless systems | Wireless Network Systems Lab | RF/digital equipment and SDR-based research testbed. |
-| Water resources | Water Quality Lab | Analytical support; training; bacterial and stormwater analyses; operational research space. |
-| Engineering | Acoustics and Vibrations / Large Chambers | Acoustics, noise control, ultrasonics, nondestructive evaluation, fuel-cell related work. |
-| Engineering | Dynamics and Smart Systems Lab | Smart materials, energy harvesting, structural health monitoring, sensing, actuation. |
-| Engineering | Metalcasting | Source page describes it as the only functioning foundry in Tennessee. |
-| Engineering | PEM Fuel Cell Laboratory | Fuel-cell research support. |
-
 ---
 
 ## Policy and Procedure Reference
-
-The Research site notes that the old Research and Sponsored Programs Handbook is archived for reference; active website pages should be treated as the source for current rates, links, and procedural details.
-
-Key policy/procedure areas:
-
-- Budget justification requirements
-- Budget revisions
-- Debarment and suspension certification
-- Drug-free workplace certification
-- CITI Responsible Conduct of Research
-- Contract approvals, project activation, and modifications
-- Contract and grant responsibilities
-- Cost principles
-- Cost sharing
-- Direct costs
-- Student-support budget category revisions
-- Sponsored funding type determination: grant vs. cooperative agreement vs. contract
-- Teacher moonlighting guidance
-- Student workers on grants/contracts
-- Record retention and disposal
-- Indirect costs
-- Research misconduct
-- NIH Grants Policy Statement
-- NSF Public Access requirement and project reports
-- No-cost extensions
-- Procurement for sponsored projects
-- Proposal approvals
-- Research incentive guidelines
-
-Primary links:
 
 - [Policies and Procedures](https://www.tntech.edu/research/researchcompliance/policies1.php)
 - [Policy Central](https://www.tntech.edu/policies/)
@@ -693,7 +651,7 @@ Primary links:
 | [Centers and Facilities](https://www.tntech.edu/research/centers-facilities.php) | Research centers/facilities overview. |
 | [Centers and Institutes](https://www.tntech.edu/research/centers-institutes.php) | University research centers and institutes. |
 
-### External sponsor and compliance references
+### Sponsor Specific Policies, Workspaces, and Tools
 
 | Resource | Use |
 |---|---|
@@ -707,18 +665,3 @@ Primary links:
 | [OFAC Sanctions Search](https://sanctionssearch.ofac.treas.gov/) | Sanctions screening. |
 | [CITI Program](https://www.citiprogram.org/) | Research training platform. |
 
----
-
-## Maintenance note
-
-This README should be reviewed before major proposal cycles and whenever Tennessee Tech updates:
-
-- F&A/rate agreements
-- fringe rate memos
-- authorized officials
-- SAM.gov registration
-- Streamlyne workflows
-- CITI training requirements
-- sponsor disclosure/security requirements
-- IRB/IACUC forms
-- COI, export-control, or research-security policies
